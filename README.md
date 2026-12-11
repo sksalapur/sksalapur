@@ -15,7 +15,7 @@
 
 ## ⚡ What I Do
 
-I build across the full stack—from **low-level Android systems, C shims, and hardware telemetry pipelines** to **cloud/edge backends and applied AI**. My focus is shipping **complete, production-ready software**, not just prototypes.
+I build across the full stack—from **low-level Android systems, C shims, and hardware telemetry pipelines** to **cloud/edge backends and applied AI**. My focus is shipping **complete, original production software**, not just prototypes.
 
 - 🔧 **Systems & Hardware**: Native `C` codec shims (`dlopen`/`dlsym`), Android Audio HAL overlays, `/proc/asound` kernel telemetry, `LSPosed`/Xposed hooks, binary ELF/Dalvik patching, Bluetooth `RFCOMM`, and `OBD2`/`ISO-TP` diagnostics.
 - 📱 **Android**: `Kotlin 2.0+`, `Jetpack Compose`, `Android Auto`, `Room DB`, `WorkManager`, `Dagger Hilt`, `Foreground Services`, `Glance` widgets, and `AGSL` runtime shaders.
@@ -31,16 +31,16 @@ I build across the full stack—from **low-level Android systems, C shims, and h
 <table>
   <tr>
     <td align="center">
-      <h3>🎧 <a href="https://github.com/sksalapur/Timbre">Timbre</a> + <a href="https://github.com/sksalapur/Timbre-addon-worker">Edge Worker</a> &nbsp;—&nbsp; <em>FLAGSHIP</em></h3>
-      <p><strong>Bit-Perfect 24-bit/192kHz Lossless Music Player &amp; Cloudflare Edge Gateway</strong></p>
-      <p>High-fidelity Android music player with direct userspace USB DAC (UAC1/UAC2) hardware routing, 0 ms queue artwork pre-warming, and live Bluetooth LHDCv5/LDAC telemetry. Paired with an original <strong>Cloudflare Workers + D1 (SQLite) TypeScript edge gateway</strong> featuring parallel lossless probing, Telegram Bot token auth, and strict daily quota enforcement.</p>
+      <h3>🏍️ <a href="https://github.com/sksalapur/MotoCortex">MotoCortex</a> (<a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous">v2 branch</a>) &nbsp;—&nbsp; <em>FLAGSHIP</em></h3>
+      <p><strong>Offline Motorcycle Telemetry, Android Auto &amp; ISO-TP Diagnostics HUD</strong></p>
+      <p>100% offline Kotlin telemetry platform built end-to-end: Bluetooth RFCOMM reflection fallback for ELM327 adapters, calibrated throttle &amp; ignition inference, and Foreground Service Room logging. Active <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous"><code>revamp/v2-autonomous</code></a> adds <strong>ISO-TP multi-frame DTC parsing</strong>, speed-density power/torque calibration, Android Auto <code>CarAppService</code>, UDP IMU lean telemetry, AGSL shaders, Room v2 &amp; 15+ unit test suites.</p>
       <p>
-        <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kotlin_2.0+-7F52FF?logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white" />
-        <img src="https://img.shields.io/badge/USB_DAC_/_AudioTrack-00E5FF" />
-        <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?logo=cloudflare&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/D1_SQLite-003B57?logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/OBD2_/_ISO--TP-FF4500" />
+        <img src="https://img.shields.io/badge/Android_Auto-3DDC84?logo=androidauto&logoColor=white" />
+        <img src="https://img.shields.io/badge/Bluetooth_RFCOMM-0082FC?logo=bluetooth&logoColor=white" />
+        <img src="https://img.shields.io/badge/AGSL_/_Room_DB-34A853?logo=sqlite&logoColor=white" />
       </p>
     </td>
   </tr>
@@ -65,7 +65,7 @@ I build across the full stack—from **low-level Android systems, C shims, and h
       <h3 align="center">📡 <a href="https://github.com/sksalapur/LHDC-For-Camellia">LHDC for Camellia</a></h3>
       <br />
       <p><strong>Native C Codec Shim &amp; Binary Patchset (48kHz/24-bit)</strong></p>
-      <p>Brings genuine LHDC V3/V5 Hi-Res audio to MediaTek Dimensity 700 devices via a <strong>native C V3&rarr;V5 ABI translation shim</strong> (<code>liblhdcBT_enc.so</code>), 2-frame A2DP batching @ 660 MTU, Fluoride TX queue expansion (120 packets) with congestion ABR, Dalvik Smali fixes, <code>framework-bluetooth.jar</code> backports, and a live WebUI tuner (<code>:9092</code>).</p>
+      <p>Brings genuine LHDC V3/V5 Hi-Res audio (up to 1000 kbps) to MediaTek Dimensity 700 devices via a <strong>native C V3&rarr;V5 ABI translation shim</strong> (<code>liblhdcBT_enc.so</code>), 2-frame A2DP batching @ 660 MTU, Fluoride TX queue expansion (120 packets) with congestion ABR, Dalvik Smali fixes, <code>framework-bluetooth.jar</code> backports, and a live WebUI tuner (<code>:9092</code>).</p>
       <p align="center">
         <img src="https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black" />
         <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" />
@@ -74,20 +74,8 @@ I build across the full stack—from **low-level Android systems, C shims, and h
       </p>
     </td>
   </tr>
-  <!-- ROW 2: HARDWARE & OFFLINE-FIRST ANDROID -->
+  <!-- ROW 2: OFFLINE-FIRST ANDROID & PRODUCTION RAG -->
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🏍️ <a href="https://github.com/sksalapur/MotoCortex">MotoCortex</a> (<a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous">v2 branch</a>)</h3>
-      <br />
-      <p><strong>Offline Motorcycle Telemetry &amp; Diagnostics HUD</strong></p>
-      <p>100% offline Android HUD featuring ELM327 Bluetooth RFCOMM reflection fallback, calibrated throttle &amp; ignition inference, and Foreground Service Room DB logging. Active <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous"><code>revamp/v2-autonomous</code></a> adds <strong>ISO-TP multi-frame DTC parsing</strong>, speed-density power/torque math, Android Auto <code>CarAppService</code>, UDP IMU lean telemetry, AGSL shaders &amp; 15+ unit test suites.</p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Kotlin_2.0+-7F52FF?logo=kotlin&logoColor=white" />
-        <img src="https://img.shields.io/badge/OBD2_/_ISO--TP-FF4500" />
-        <img src="https://img.shields.io/badge/Android_Auto-3DDC84?logo=androidauto&logoColor=white" />
-        <img src="https://img.shields.io/badge/AGSL_/_Room_DB-34A853?logo=sqlite&logoColor=white" />
-      </p>
-    </td>
     <td width="50%" valign="top">
       <h3 align="center">📸 <a href="https://github.com/sksalapur/RoutePix">RoutePix</a></h3>
       <br />
@@ -100,9 +88,6 @@ I build across the full stack—from **low-level Android systems, C shims, and h
         <img src="https://img.shields.io/badge/ML_Kit-34A853?logo=google&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <!-- ROW 3: AI / RAG / ML -->
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🕉️ <a href="https://github.com/sksalapur/SanatanaGPT">SanatanaGPT</a></h3>
       <br />
@@ -115,6 +100,9 @@ I build across the full stack—from **low-level Android systems, C shims, and h
         <img src="https://img.shields.io/badge/LLaMA%20%7C%20Gemini-4285F4?logo=google&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <!-- ROW 3: ML & DATA ENGINEERING -->
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🛡️ <a href="https://github.com/sksalapur/ReviewTrust">ReviewTrust AI</a></h3>
       <br />
@@ -127,9 +115,6 @@ I build across the full stack—from **low-level Android systems, C shims, and h
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <!-- ROW 4: DATA ENGINEERING & FRAMEWORK MODS -->
-  <tr>
     <td width="50%" valign="top">
       <h3 align="center">📱 <a href="https://github.com/sksalapur/gsmarena-scraper">GSMArena Scraper</a></h3>
       <br />
@@ -141,6 +126,9 @@ I build across the full stack—from **low-level Android systems, C shims, and h
         <img src="https://img.shields.io/badge/Data_Engineering-FF9900?logo=amazondynamodb&logoColor=white" />
       </p>
     </td>
+  </tr>
+  <!-- ROW 4: FRAMEWORK MODS & REAL-TIME TRACKING -->
+  <tr>
     <td width="50%" valign="top">
       <h3 align="center">🎯 <a href="https://github.com/sksalapur/MIUI-Back-Gesture-Width">MIUI Back Gesture Width</a></h3>
       <br />
@@ -152,6 +140,17 @@ I build across the full stack—from **low-level Android systems, C shims, and h
         <img src="https://img.shields.io/badge/Python_Build-3776AB?logo=python&logoColor=white" />
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🚌 <a href="https://github.com/sksalapur/NextStop">NextStop</a></h3>
+      <br />
+      <p><strong>Real-time School Bus GPS Tracking (4★)</strong></p>
+      <p>Live GPS push every 4s, Haversine ETA, FCM proximity alerts, Dagger Hilt dependency injection, and role-based Compose UI (Driver/Student/Admin).</p>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/Google_Maps-34A853?logo=googlemaps&logoColor=white" />
+      </p>
+    </td>
   </tr>
 </table>
 
@@ -160,8 +159,8 @@ I build across the full stack—from **low-level Android systems, C shims, and h
 ## 🧩 Open-Source Contributions & Additional Work
 
 - 🖥️ **[iDroid](https://github.com/sksalapur/iDroid)** *(OSS Systems Contribution to [`tiann/iDroid`](https://github.com/tiann/iDroid))* — `C++` / `C` / `Go` / Metal patch ([commit `3e3aadf`](https://github.com/sksalapur/iDroid/commit/3e3aadfedc051d83aa2cd7e7655c350ed184bb61)) resolving Adreno 830 Metal-to-Vulkan GPU mode, Spotlight CPU spin, and IconServices `vm_copy` bounds.
-- 🚌 **[NextStop](https://github.com/sksalapur/NextStop)** *(4★)* — Real-time school bus GPS tracking in Kotlin, Jetpack Compose, Dagger Hilt & Firebase (4s live updates, Haversine ETA, FCM proximity alerts, role-based Driver/Student/Admin UI).
-- ✅ **[TaskSync](https://github.com/sksalapur/TaskSync)** *([Live App](https://tasksync-0711.web.app))* — Real-time collaborative workspace with pagination and workflow state transitions built in React 18, Vite, TailwindCSS & Firebase.
+- ✅ **[TaskSync](https://github.com/sksalapur/TaskSync)** *([Live App](https://tasksync-0711.web.app) &middot; 2★)* — Real-time collaborative workspace with pagination and workflow state transitions built in React 18, Vite, TailwindCSS &amp; Firebase.
+- ☁️ **[Timbre-addon-worker](https://github.com/sksalapur/Timbre-addon-worker)** *(Standalone Edge API)* — Original `TypeScript` Cloudflare Workers + D1 SQLite stream resolver &amp; Telegram bot quota gateway (written independently; companion client archived).
 - 💤 **[MIUI-Home-DT2S](https://github.com/sksalapur/MIUI-Home-DT2S)** — Single-purpose Java LSPosed module enabling Double Tap to Sleep on empty launcher workspace areas.
 
 ---
