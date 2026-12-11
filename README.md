@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=250&section=header&text=Shashank%20Salapur&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Android%20%7C%20Systems%20%7C%20Backend%20%7C%20AI%20Engineer&descAlignY=60&descAlign=50&fontColor=ffffff" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=560&lines=Building+Things+That+Actually+Ship;Android+%7C+Kotlin+%7C+Jetpack+Compose;Audio+HAL+%7C+Native+C+%7C+LSPosed;Python+%7C+FastAPI+%7C+Cloudflare+Workers;Open+To+Internships+%26+Remote+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=560&lines=Building+Things+That+Actually+Ship;Android+%7C+Kotlin+%7C+Jetpack+Compose;Audio+HAL+%7C+Native+C+%7C+LSPosed;Python+%7C+FastAPI+%7C+Next.js+%26+RAG;Open+To+Internships+%26+Remote+Roles" alt="Typing SVG" />
 </div>
 
 <p align="center">
@@ -160,7 +160,6 @@ I build across the full stack—from **low-level Android systems, C shims, and h
 
 - 🖥️ **[iDroid](https://github.com/sksalapur/iDroid)** *(OSS Systems Contribution to [`tiann/iDroid`](https://github.com/tiann/iDroid))* — `C++` / `C` / `Go` / Metal patch ([commit `3e3aadf`](https://github.com/sksalapur/iDroid/commit/3e3aadfedc051d83aa2cd7e7655c350ed184bb61)) resolving Adreno 830 Metal-to-Vulkan GPU mode, Spotlight CPU spin, and IconServices `vm_copy` bounds.
 - ✅ **[TaskSync](https://github.com/sksalapur/TaskSync)** *([Live App](https://tasksync-0711.web.app) &middot; 2★)* — Real-time collaborative workspace with pagination and workflow state transitions built in React 18, Vite, TailwindCSS &amp; Firebase.
-- ☁️ **[Timbre-addon-worker](https://github.com/sksalapur/Timbre-addon-worker)** *(Standalone Edge API)* — Original `TypeScript` Cloudflare Workers + D1 SQLite stream resolver &amp; Telegram bot quota gateway (written independently; companion client archived).
 - 💤 **[MIUI-Home-DT2S](https://github.com/sksalapur/MIUI-Home-DT2S)** — Single-purpose Java LSPosed module enabling Double Tap to Sleep on empty launcher workspace areas.
 
 ---
