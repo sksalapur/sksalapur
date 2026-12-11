@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=250&section=header&text=Shashank%20Salapur&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Android%20%26%20Systems%20Developer%20%7C%20Backend%20%26%20AI%20Engineer&descAlignY=60&descAlign=50&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=111111&height=250&section=header&text=Shashank%20Salapur&fontSize=80&animation=fadeIn&fontAlignY=35&desc=Android%20%7C%20Systems%20%7C%20Backend%20%7C%20AI%20Engineer&descAlignY=60&descAlign=50&fontColor=ffffff" />
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=480&lines=Building+Things+That+Actually+Ship;Android+%7C+Kotlin+%7C+Jetpack+Compose;Audio+HAL+%7C+Native+C+%7C+LSPosed;Python+%7C+FastAPI+%7C+Cloudflare+Workers;Open+To+Internships+%26+Remote+Roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00D2FF&center=true&vCenter=true&width=560&lines=Building+Things+That+Actually+Ship;Android+%7C+Kotlin+%7C+Jetpack+Compose;Audio+HAL+%7C+Native+C+%7C+LSPosed;Python+%7C+FastAPI+%7C+Cloudflare+Workers;Open+To+Internships+%26+Remote+Roles" alt="Typing SVG" />
 </div>
 
 <p align="center">
