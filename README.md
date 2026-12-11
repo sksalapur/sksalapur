@@ -31,9 +31,9 @@ I build across the full stack—from **low-level Android systems, C shims, and h
 <table>
   <tr>
     <td align="center">
-      <h3>🏍️ <a href="https://github.com/sksalapur/MotoCortex">MotoCortex</a> (<a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous">v2 branch</a>) &nbsp;—&nbsp; <em>FLAGSHIP</em></h3>
+      <h3>🏍️ <a href="https://github.com/sksalapur/MotoCortex">MotoCortex V2</a> &nbsp;—&nbsp; <em>FLAGSHIP</em></h3>
       <p><strong>Offline Motorcycle Telemetry, Android Auto &amp; ISO-TP Diagnostics HUD</strong></p>
-      <p>100% offline Kotlin telemetry platform built end-to-end: Bluetooth RFCOMM reflection fallback for ELM327 adapters, calibrated throttle &amp; ignition inference, and Foreground Service Room logging. Active <a href="https://github.com/sksalapur/MotoCortex/tree/revamp/v2-autonomous"><code>revamp/v2-autonomous</code></a> adds <strong>ISO-TP multi-frame DTC parsing</strong>, speed-density power/torque calibration, Android Auto <code>CarAppService</code>, UDP IMU lean telemetry, AGSL shaders, Room v2 &amp; 15+ unit test suites.</p>
+      <p>100% offline Kotlin telemetry platform built end-to-end: Bluetooth RFCOMM reflection fallback for ELM327 adapters, calibrated throttle &amp; ignition inference, and Foreground Service Room logging, plus <strong>ISO-TP multi-frame DTC parsing</strong>, speed-density power/torque calibration, Android Auto <code>CarAppService</code>, UDP IMU lean telemetry, AGSL shaders, Room v2 &amp; 15+ unit test suites.</p>
       <p>
         <img src="https://img.shields.io/badge/Kotlin_2.0+-7F52FF?logo=kotlin&logoColor=white" />
         <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?logo=jetpackcompose&logoColor=white" />
