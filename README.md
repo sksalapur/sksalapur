@@ -52,7 +52,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
     <td width="50%" valign="top">
       <h3 align="center">🤖 <a href="https://github.com/sksalapur/voltage_camellia">VoltageOS 6.4</a> &amp; <a href="https://github.com/sksalapur/infinity_camellia">Infinity X 4.3</a></h3>
       <br />
-      <p><strong>Unofficial Android 17 (<code>cp2a</code>) ROMs for <code>camellia</code> / MT6833</strong></p>
+      <p><strong>Unofficial Android 17 (<code>cp2a</code>) ROMs &middot; 371 GitHub Downloads</strong></p>
       <p>Maintained release hubs, manifests &amp; OTA feeds for Redmi Note 10 5G / Note 10T 5G / POCO M3 Pro 5G (<code>M2103K19I</code> verified, SELinux <code>Enforcing</code>, <code>0</code> crashes). Ships <strong>FLUX 6.6 v1.2</strong>, <code>MiuiCamera</code> + <code>Aperture</code>, <code>MiRemote</code>, 5G NR SA (<code>mtk_5g_sa</code>), recovery touch, SD card &amp; AAC VBR fixes, SourceForge GApps/Vanilla builds &amp; <a href="https://t.me/camellia_builds_by_sks">Telegram support</a>.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Android_17-3DDC84?logo=android&logoColor=white" />
@@ -91,7 +91,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
     <td width="50%" valign="top">
       <h3 align="center">💎 <a href="https://github.com/sksalapur/Bypass-Audio-Engine">Bypass Audio Engine</a></h3>
       <br />
-      <p><strong>Zero-Latency Android Audio HAL Mod &amp; Companion Suite</strong></p>
+      <p><strong>Zero-Latency Android Audio HAL Mod &amp; Companion (55 Downloads)</strong></p>
       <p>Bypasses Android AudioFlinger 48 kHz resampling up to 384 kHz via <code>DIRECT|RAW</code> HAL overlays, <strong>0.05 ms lock-free kernel ALSA polling</strong> (eliminating 45 ms mutex freezes), LSPosed hooks, Bluetooth RFCOMM TWS ANC/battery telemetry, live widgets, and a Compose + Cyberpunk WebUI (<code>:9090</code>) suite.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
@@ -133,7 +133,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
     <td width="50%" valign="top">
       <h3 align="center">📸 <a href="https://github.com/sksalapur/RoutePix">RoutePix</a></h3>
       <br />
-      <p><strong>Unlimited Telegram Cloud Albums + On-Device AI Search</strong></p>
+      <p><strong>Unlimited Telegram Cloud Albums + AI Search (4★ &middot; 23 Releases &middot; 92 Downloads)</strong></p>
       <p>Zero-cost collaborative photo sharing using Telegram Bot API as cloud storage. Features WorkManager upload queues, <strong>AES-256-GCM encryption</strong>, and on-device ML Kit semantic image indexing across 13+ shipped releases.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
@@ -186,7 +186,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
     <td width="50%" valign="top">
       <h3 align="center">🎯 <a href="https://github.com/sksalapur/MIUI-Back-Gesture-Width">MIUI Back Gesture Width</a></h3>
       <br />
-      <p><strong>LSPosed Input Pipeline Hook &amp; Custom APK Toolchain</strong></p>
+      <p><strong>LSPosed Input Pipeline Hook &amp; Custom APK Toolchain (1★ &middot; 57 Downloads)</strong></p>
       <p>Runtime Java hook into MIUI/HyperOS launcher (<code>com.miui.home</code>) customizing touch trigger zones, swipe thresholds, and flick sensitivity&mdash;compiled directly via a zero-Gradle Python (<code>aapt</code>/<code>d8</code>/<code>apksigner</code>) build pipeline.</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" />
@@ -197,7 +197,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
     <td width="50%" valign="top">
       <h3 align="center">🚌 <a href="https://github.com/sksalapur/NextStop">NextStop</a></h3>
       <br />
-      <p><strong>Real-time School Bus GPS Tracking (4★)</strong></p>
+      <p><strong>Real-time School Bus GPS Tracking (4★ &middot; 24 Downloads)</strong></p>
       <p>Live GPS push every 4s, Haversine ETA, FCM proximity alerts, Dagger Hilt dependency injection, and role-based Compose UI (Driver/Student/Admin).</p>
       <p align="center">
         <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" />
@@ -215,7 +215,7 @@ I build across the full stack—from **AOSP/Android 17 ROMs, Linux 6.6 kernels, 
 - 📡 **[`mtk_5g_sa` — Upstream Cherry-Pick](https://github.com/cristidclxvi/android_device_xiaomi_camellia/commit/e15c1758b6e1da46dbc9539a4d9c788eb4c5e2b7)** *(Cherry-picked into [`cristidclxvi/android_device_xiaomi_camellia`](https://github.com/cristidclxvi/android_device_xiaomi_camellia) `lineage-24.0`, 29★)* — `C++` / HIDL / SELinux commit `e15c1758` (`7 files, +235 insertions`, from `6d1a084`): native 188-line `IMtkRadioEx` daemon (`getSmartRatSwitch` / `smartRatSwitch`) enabling 5G NR SA provisioning at boot plus `config_hotswapCapable`.
 - 🖥️ **[iDroid](https://github.com/sksalapur/iDroid)** *(OSS Systems Contribution to [`tiann/iDroid`](https://github.com/tiann/iDroid))* — `C++` / `C` / `Go` / Metal patch ([commit `3e3aadf`](https://github.com/sksalapur/iDroid/commit/3e3aadfedc051d83aa2cd7e7655c350ed184bb61)) resolving Adreno 830 Metal-to-Vulkan GPU mode, Spotlight CPU spin, and IconServices `vm_copy` bounds.
 - ✅ **[TaskSync](https://github.com/sksalapur/TaskSync)** *([Live App](https://tasksync-0711.web.app) &middot; 1★)* — Real-time collaborative workspace with pagination and workflow state transitions built in React 18, Vite, TailwindCSS &amp; Firebase.
-- 💤 **[MIUI-Home-DT2S](https://github.com/sksalapur/MIUI-Home-DT2S)** — Single-purpose Java LSPosed module enabling Double Tap to Sleep on empty launcher workspace areas.
+- 💤 **[MIUI-Home-DT2S](https://github.com/sksalapur/MIUI-Home-DT2S)** *(46 downloads)* — Single-purpose Java LSPosed module enabling Double Tap to Sleep on empty launcher workspace areas.
 
 ### 🛠️ Patched Android 17 Forks (`camellia` / MT6833)
 
